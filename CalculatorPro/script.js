@@ -85,7 +85,7 @@ buttons.forEach((button) => {
   });
 });
 
-function calculateResult() {
+function calculatorResult() {
   let secondValue = parseFloat(currentInput);
   if (operator === "/" && secondValue === 0) {
     throw new Error("Division by zero");
@@ -96,7 +96,7 @@ function calculateResult() {
       return firstValue + secondValue;
     case "-":
       return firstValue - secondValue;
-    case "x":
+    case "*":
       return firstValue * secondValue;
     case "/":
       return firstValue / secondValue;
